@@ -1,0 +1,20 @@
+{
+  "name": "imtiazepu/herd-mailer",
+  "description": "A helper plugin to configure SMTP for PHPMailer.",
+  "type": "wordpress-plugin",
+  "autoload": {
+    "psr-4": {
+      "HerdMailer\\": "src/"
+    }
+  },
+  "minimum-stability": "stable",
+  "license": "proprietary",
+  "authors": [
+    {
+      "name": "imtiazepu",
+      "email": "info@imtiazepu.com"
+    }
+  ],
+  "require": {
+  }
+}
