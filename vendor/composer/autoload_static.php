@@ -9,12 +9,12 @@ class ComposerStaticInitab2a93b68b129c6526776049fecbc54c
     public static $prefixLengthsPsr4 = array (
         'H' => 
         array (
-            'HerdMailer\\' => 11,
+            'HMLR\\' => 5,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'HerdMailer\\' => 
+        'HMLR\\' => 
         array (
             0 => __DIR__ . '/../..' . '/src',
         ),

@@ -6,5 +6,5 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
-    'HerdMailer\\' => array($baseDir . '/src'),
+    'HMLR\\' => array($baseDir . '/src'),
 );
