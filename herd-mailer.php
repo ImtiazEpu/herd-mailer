@@ -24,8 +24,11 @@ if ( file_exists( __DIR__ . '/vendor/autoload.php' ) ) {
 
 use HMLR\Admin\HMLR_Settings_Page;
 use HMLR\Admin\HMLR_Rest_Controller;
+use HMLR\Mailer\HMLR_Mailer_Configurator;
 
 add_action( 'admin_menu', array( HMLR_Settings_Page::class, 'register_menu' ) );
 add_action( 'admin_enqueue_scripts', array( HMLR_Settings_Page::class, 'enqueue_assets' ) );
-
 add_action( 'rest_api_init', array( HMLR_Rest_Controller::class, 'register_routes' ) );
+
+// ✅ Configure PHPMailer using your plugin's config loader
+add_action( 'phpmailer_init', array( HMLR_Mailer_Configurator::class, 'configure' ) );
